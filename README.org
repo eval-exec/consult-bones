@@ -1,7 +1,7 @@
 #+TITLE: consult-bones
 #+SUBTITLE: Browse [[https://github.com/eval-exec/bones][bones]] definitions with Consult
 
-[[https://github.com/user-attachments/assets/51868e27-2c87-4151-954a-ce936dbe89bb]]
+#+HTML: <p align="center"><img src="https://github.com/user-attachments/assets/51868e27-2c87-4151-954a-ce936dbe89bb" alt="consult-bones in action" width="800"></p>
 
 A Consult frontend for the =bones= code indexer.
 
